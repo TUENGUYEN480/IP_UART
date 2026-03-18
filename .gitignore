@@ -1,0 +1,20 @@
+## Ignore simulator and build artifacts
+11_xcelium/
+11_xcelium
+waves.shm/
+xcelium.d/
+*.log
+*.db
+*.pak
+*.bak
+simvision*.diag
+
+# Editor and OS
+.vscode/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
