@@ -25,17 +25,4 @@ Thư mục chính:
   - UART_TX_Testbench_top.sv
   - UART_TX_testcase.sv
 
-Ghi chú nhanh:
 
-- File cấu hình mô phỏng và output (thư mục `11_xcelium`) đã được thêm vào `.gitignore`.
-- Để chạy mô phỏng, sử dụng bộ công cụ tương thích của bạn (ví dụ: Xcelium). Các file testbench có sẵn trong `01_bench/`.
-
-How to use:
-
-1. Clone repo:
-
-   git clone https://github.com/TUENGUYEN480/IP_UART.git
-
-2. Mở thư mục và chạy mô phỏng theo flow bạn có (vd. `xrun`, `xmsim`, v.v.).
-
-Liên hệ: TUENGUYEN480 trên GitHub.
